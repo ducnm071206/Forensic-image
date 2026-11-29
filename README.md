@@ -182,6 +182,12 @@ Do đó, kết quả cần được xem là kết quả thực nghiệm trên b�
 
 Dự án đã nghiên cứu và triển khai hai phương pháp ELA, JPEG Ghost, đồng thời xây dựng phương pháp Fusion để kết hợp kết quả của chúng.
 
+
+
+
+## samples
+https://drive.google.com/drive/folders/173bzGV8FwOXr6kvFwhWKV7BVYSDn6Esf?usp=sharing
+
 Bên cạnh đó, dự án thực hiện so sánh hai phiên bản V1 và V2 nhằm khảo sát ảnh hưởng của chuẩn hóa theo đặc trưng kết cấu ảnh.
 
 Kết quả thực nghiệm cho thấy Fusion đạt F1-score 0,2111 trên tập Test. Tuy nhiên, vẫn còn những hạn chế về quy mô dữ liệu và khả năng phát hiện giữa các loại giả mạo.
